@@ -1,2 +1,1 @@
 
-const noteSchema = z
